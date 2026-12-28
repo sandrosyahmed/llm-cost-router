@@ -1,0 +1,33 @@
+{
+  "name": "llm-cost-router",
+  "version": "1.0.0",
+  "description": "Smart multi-model LLM complexity router, fallback engine, and monthly token cost simulator.",
+  "type": "module",
+  "bin": {
+    "llm-cost-router": "./bin/llm-cost-router.mjs"
+  },
+  "exports": {
+    ".": "./src/router.mjs",
+    "./catalog": "./src/catalog.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo:route": "node ./bin/llm-cost-router.mjs route \"Classify this support ticket into billing, bug, or feature\"",
+    "demo:simulate": "node ./bin/llm-cost-router.mjs simulate ./examples/saas-workload.json"
+  },
+  "keywords": [
+    "llm",
+    "ai-agents",
+    "cost-optimization",
+    "model-routing",
+    "finops",
+    "gemini",
+    "openai",
+    "anthropic"
+  ],
+  "author": "sandrosyahmed",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

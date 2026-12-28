@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Support Ticket Triage",
+    "samplePrompt": "Classify this customer message into billing, bug, or account-access and return JSON.",
+    "monthlyCalls": 80000,
+    "inputTokens": 450,
+    "outputTokens": 120
+  },
+  {
+    "name": "Invoice OCR & JSON Extract",
+    "samplePrompt": "Extract vendor, date, line items, and total tax as structured JSON.",
+    "monthlyCalls": 35000,
+    "inputTokens": 1400,
+    "outputTokens": 350
+  },
+  {
+    "name": "SQL Analytics Copilot",
+    "samplePrompt": "Write an optimized PostgreSQL SQL query with CTEs to compute 30-day cohort retention.",
+    "monthlyCalls": 12000,
+    "inputTokens": 1800,
+    "outputTokens": 500
+  },
+  {
+    "name": "PR Security & Architecture Review",
+    "samplePrompt": "Perform a security audit and distributed architecture trade-off review on this diff.",
+    "monthlyCalls": 3000,
+    "inputTokens": 9000,
+    "outputTokens": 1200
+  }
+]
